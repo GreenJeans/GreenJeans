@@ -1,23 +1,18 @@
-# Tyler Morita
+# Tyler Morita (GreenJeans)
 
-Lead Quality Engineer at InEight. I build AI agent tooling in the open:
-clients, command-line tools, and the rules layer that keeps personal
-agents supervised, auditable, and easy to stop.
+I build agent tooling in the open: harnesses that keep agents inside clear authority, protocols for verified handoffs between agents, and surfaces that let humans supervise, approve, and audit agent actions.
 
-## What I'm building
+Agents you can supervise. Watch what they do, approve what matters, keep the receipts.
 
-- **[Hostline](https://github.com/GreenJeans/ahp-android-client)** —
-  native Android and iOS client for VS Code agent sessions over the
-  Agent Host Protocol. Watch sessions, review diffs, and approve tool
-  calls from your phone.
-- **[ahp-devtunnel-cli](https://github.com/GreenJeans/ahp-devtunnel-cli)** —
-  headless CLI for AHP hosts over VS Code Dev Tunnels. Read-tier by
-  default; writes are gated by a flag, an allowlist, and a ticket.
-- **[Muse Setup Kit](https://github.com/GreenJeans/muse-setup-kit)** —
-  a modular rules layer for personal agents: procedures, memory, a
-  morning brief, and multi-agent coordination patterns.
+## Start here
 
-## Elsewhere
+- [Hostline](https://github.com/GreenJeans/ahp-android-client): native iOS and Android client for VS Code agent sessions. Notifications, steering, and approvals over your own tunnel. No relay, no account, no telemetry. Also on the [App Store](https://apps.apple.com/us/app/hostline-ahp-client/id6833331117).
+- [ahp-devtunnel-cli](https://github.com/GreenJeans/ahp-devtunnel-cli): command line bridge for agent hosts. Read-tier access by default, gated and ticketed writes.
+- [Muse Setup Kit Community Edition](https://github.com/GreenJeans/muse-setup-kit): modular procedures, memory, and verification rules for personal agents. Archived at v0.23 and kept for reference.
 
-- Site: [capngreenjeans.com](https://capngreenjeans.com)
-- Support the work: [GitHub Sponsors](https://github.com/sponsors/GreenJeans)
+## Focus
+
+Verified handoffs, trust escalation, auditability, traceability, and quality engineering for agent systems. Model-agnostic by design.
+
+Website: https://capngreenjeans.com
+LinkedIn: https://www.linkedin.com/in/tylermorita/
